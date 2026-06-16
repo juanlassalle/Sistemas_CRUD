@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="01_ControlDeInventario/01_ControlDeInventario.csproj" Id="42e19e17-8ac6-45af-aef9-f4f85fce10b9" />
+  <Project Path="02_RegistroGimnasio/02_RegistroGimnasio.csproj" Id="79fbab8b-de80-4357-8c50-c19d7add3fa5" />
+  <Project Path="03_SistemaAlumnoCalificaciones/03_SistemaAlumnoCalificaciones.csproj" Id="41941370-8e5b-411d-aeff-5081a5243543" />
+  <Project Path="04_SistemaReservaVuelo/04_SistemaReservaVuelo.csproj" Id="13f0c605-bc72-42e3-a316-a4e495a1888e" />
+  <Project Path="05_EstacionamientoTarifado/05_EstacionamientoTarifado.csproj" Id="26e70137-4da1-454f-8bf0-5c156411f7ab" />
+</Solution>
